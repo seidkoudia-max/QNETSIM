@@ -1,4 +1,7 @@
-# QNETSIM 
+# QNETSIM
+
+Licensed under the [Apache License 2.0](LICENSE). See [NOTICE](NOTICE) for
+copyright information. Third-party components retain their own terms.
 
 This folder is a GitHub-ready standalone bundle of the active QNETSIM apps:
 
