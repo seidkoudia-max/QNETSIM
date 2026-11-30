@@ -1,5 +1,8 @@
 # QNETSIM
 
+Licensed under the [Apache License 2.0](LICENSE). See [NOTICE](NOTICE) for
+copyright information. Third-party components retain their own terms.
+
 QNETSIM is a standalone simulator for satellite and hybrid quantum networks.
 It includes physical-layer models, mobility, routing, controller interfaces,
 plotting, and a QNETSIM-native discrete-event simulation (DES) framework.
